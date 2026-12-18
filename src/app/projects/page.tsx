@@ -30,7 +30,6 @@ export default function ProjectsRoom() {
 
       <Gallery
         id="selected"
-        aside={t("Main hall", "Gian chính")}
         title={t("Selected projects", "Dự án chọn lọc")}
         intro={t(
           "Real-time product delivery, business data integrity, and web architecture.",
@@ -46,7 +45,6 @@ export default function ProjectsRoom() {
 
       <Gallery
         id="more"
-        aside={t("Side gallery", "Gian phụ")}
         title={t("Also in the collection", "Cũng trong bộ sưu tập")}
       >
         <div className="grid gap-6 md:grid-cols-2">
@@ -58,7 +56,6 @@ export default function ProjectsRoom() {
 
       <Gallery
         id="archive"
-        aside={t("Store room", "Kho")}
         title={t("Archive", "Kho lưu trữ")}
         intro={t(
           "Coursework, client work and experiments. Kept public because the comparisons between them are the interesting part.",

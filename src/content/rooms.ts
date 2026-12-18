@@ -74,8 +74,8 @@ export const rooms = [
     label: t("Stack & Lab", "Công nghệ & Lab"),
     aside: t("Room IV · The workshop", "Phòng IV · Xưởng"),
     wall: t(
-      "The tools on the bench. Nine domains around one core, and a 3D lab you can take apart.",
-      "Đồ nghề trên bàn. Chín mảng quanh một lõi, và một phòng thí nghiệm 3D bạn có thể tháo rời.",
+      "The tools on the bench, grouped by where I reach for them, and a 3D lab you can take apart.",
+      "Đồ nghề trên bàn, xếp theo lúc tôi cần đến chúng, và một phòng thí nghiệm 3D bạn có thể tháo rời.",
     ),
   },
 ] as const satisfies readonly Room[];

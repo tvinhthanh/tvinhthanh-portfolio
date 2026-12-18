@@ -61,11 +61,11 @@ export function Exhibit({ project, detail, variant, flip = false, delay = 0 }: P
             className={hang ? "aspect-[16/8] lg:aspect-auto lg:h-full lg:min-h-[21rem]" : "aspect-[16/6]"}
           />
           <span className="absolute left-5 top-4 flex flex-wrap items-center gap-2 sm:left-6">
-            <span className="mono rounded-chip border border-line bg-paper/85 px-2.5 py-0.5 text-step--2 uppercase tracking-[0.14em] text-ink-soft">
+            <span className="rounded-chip border border-line bg-paper/85 px-2.5 py-0.5 text-step--1 text-ink-soft">
               <T v={categoryLabel[project.category]} />
             </span>
             {project.rulesUrl ? (
-              <span className="mono rounded-chip border border-accent/40 bg-paper/85 px-2.5 py-0.5 text-step--2 uppercase tracking-[0.12em] text-accent">
+              <span className="rounded-chip border border-accent/40 bg-paper/85 px-2.5 py-0.5 text-step--1 text-accent">
                 <T v={labels.aiNative} />
               </span>
             ) : null}
@@ -95,14 +95,14 @@ export function Exhibit({ project, detail, variant, flip = false, delay = 0 }: P
 
           <dl className="mt-5 space-y-2.5 border-t border-line-soft pt-4 text-step--1">
             <div className="grid grid-cols-[6.5rem_minmax(0,1fr)] gap-x-4">
-              <dt className="mono pt-0.5 text-step--2 uppercase tracking-[0.13em] text-ink-faint">
+              <dt className="pt-0.5 text-step--1 text-ink-faint">
                 <T v={labels.built} />
               </dt>
               <dd className="text-ink-soft">{project.built.join(" · ")}</dd>
             </div>
             {hang ? (
               <div className="grid grid-cols-[6.5rem_minmax(0,1fr)] gap-x-4">
-                <dt className="mono pt-0.5 text-step--2 uppercase tracking-[0.13em] text-ink-faint">
+                <dt className="pt-0.5 text-step--1 text-ink-faint">
                   <T v={labels.role} />
                 </dt>
                 <dd className="line-clamp-3 text-ink-soft">
@@ -118,7 +118,7 @@ export function Exhibit({ project, detail, variant, flip = false, delay = 0 }: P
               transitionTypes={["nav-forward"]}
               tabIndex={-1}
               aria-hidden="true"
-              className="mono inline-flex items-center gap-2 text-step--2 uppercase tracking-[0.14em] text-accent no-underline"
+              className="inline-flex items-center gap-2 text-step--1 text-accent no-underline"
             >
               <T v={labels.view} />
               <span className="transition-transform duration-300 group-hover:translate-x-1">→</span>

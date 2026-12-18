@@ -41,16 +41,16 @@ export default function PrinciplesRoom() {
         </figure>
       </Reveal>
 
-      <Gallery id="where" aside={t("Commentary", "Chú giải")} title={t("Where it shows up", "Nó hiện ra ở đâu")}>
+      <Gallery id="where" title={t("Where it shows up", "Nó hiện ra ở đâu")}>
         <Reveal className="placard p-5 sm:p-8">
           <div className="overflow-x-auto">
             <table className="w-full min-w-[36rem] border-collapse text-left">
               <thead>
                 <tr className="border-b border-line">
-                  <th scope="col" className="mono w-[12rem] pb-3 pr-6 text-step--2 font-normal uppercase tracking-[0.14em] text-ink-faint">
+                  <th scope="col" className="w-[12rem] pb-3 pr-6 text-step--1 font-normal text-ink-faint">
                     <T v={columns.where} />
                   </th>
-                  <th scope="col" className="mono pb-3 text-step--2 font-normal uppercase tracking-[0.14em] text-ink-faint">
+                  <th scope="col" className="pb-3 text-step--1 font-normal text-ink-faint">
                     <T v={columns.how} />
                   </th>
                 </tr>

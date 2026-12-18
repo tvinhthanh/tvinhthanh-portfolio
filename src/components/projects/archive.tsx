@@ -43,7 +43,7 @@ export function Archive() {
               type="button"
               onClick={() => setCategory(c.id)}
               aria-pressed={active}
-              className={`mono inline-flex min-h-11 items-center gap-2 rounded-base border px-3 text-step--2 uppercase tracking-[0.12em] transition-colors duration-200 sm:min-h-0 sm:py-1.5 ${
+              className={`inline-flex min-h-11 items-center gap-2 rounded-base border px-3 text-step--1 transition-colors duration-200 sm:min-h-0 sm:py-1.5 ${
                 active
                   ? "border-accent bg-accent-wash text-accent"
                   : "border-line text-ink-faint hover:border-hairline hover:text-ink-soft"
@@ -55,7 +55,7 @@ export function Archive() {
             </button>
           );
         })}
-        <p className="mono ml-auto text-step--2 uppercase tracking-[0.12em] text-ink-faint">
+        <p className="ml-auto text-step--1 text-ink-faint">
           <span className="tnum">{rows.length}</span> <T v={copy.count} />
         </p>
       </div>
@@ -80,19 +80,19 @@ export function Archive() {
               <tr className="border-b border-line">
                 <th
                   scope="col"
-                  className="mono pb-3 pr-6 text-step--2 font-normal uppercase tracking-[0.13em] text-ink-faint"
+                  className="pb-3 pr-6 text-step--1 font-normal text-ink-faint"
                 >
                   <T v={copy.project} />
                 </th>
                 <th
                   scope="col"
-                  className="mono pb-3 pr-6 text-step--2 font-normal uppercase tracking-[0.13em] text-ink-faint"
+                  className="pb-3 pr-6 text-step--1 font-normal text-ink-faint"
                 >
                   <T v={copy.built} />
                 </th>
                 <th
                   scope="col"
-                  className="mono pb-3 text-step--2 font-normal uppercase tracking-[0.13em] text-ink-faint"
+                  className="pb-3 text-step--1 font-normal text-ink-faint"
                 >
                   <T v={copy.updated} />
                 </th>
@@ -140,7 +140,7 @@ export function Archive() {
                           href={p.demoUrl}
                           target="_blank"
                           rel="noreferrer noopener"
-                          className="mono inline-flex items-center gap-1 rounded-chip border border-accent/40 bg-accent-wash px-1.5 py-0.5 text-step--2 text-accent uppercase tracking-wider no-underline transition-colors hover:border-accent"
+                          className="inline-flex items-center gap-1 rounded-chip border border-accent/40 bg-accent-wash px-1.5 py-0.5 text-step--1 text-accent no-underline transition-colors hover:border-accent"
                         >
                           Demo ↗
                         </a>
@@ -162,7 +162,7 @@ export function Archive() {
           href={`${profile.githubUrl}?tab=repositories`}
           target="_blank"
           rel="noreferrer noopener"
-          className="mono inline-flex items-center gap-2 text-step--2 uppercase tracking-[0.13em] text-ink-soft no-underline transition-colors hover:text-accent"
+          className="inline-flex items-center gap-2 text-step--1 text-ink-soft no-underline transition-colors hover:text-accent"
         >
           <T v={copy.all} />
           <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">

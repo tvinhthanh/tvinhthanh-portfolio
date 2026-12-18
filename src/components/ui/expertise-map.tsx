@@ -173,7 +173,7 @@ export function ExpertiseMap() {
                   y={label.y}
                   textAnchor={label.x > C + 4 ? "start" : label.x < C - 4 ? "end" : "middle"}
                   dominantBaseline="middle"
-                  className="pointer-events-none fill-current uppercase"
+                  className="pointer-events-none fill-current"
                   style={{
                     fontFamily: "var(--font-code), monospace",
                     fontSize: "var(--step--2)",
@@ -202,7 +202,7 @@ export function ExpertiseMap() {
             x={C}
             y={C - 8}
             textAnchor="middle"
-            className="fill-current uppercase"
+            className="fill-current"
             style={{
               fontFamily: "var(--font-code), monospace",
               fontSize: "var(--step--2)",
@@ -231,7 +231,7 @@ export function ExpertiseMap() {
 
       {/* ---------- detail panel ---------- */}
       <div className="panel hidden p-6 sm:block" aria-live="polite">
-        <p className="mono text-step--2 uppercase tracking-[0.14em] text-accent">
+        <p className="text-step--1 text-accent">
           <T v={active.aside} />
         </p>
         <h3 className="display mt-2 text-step-2 text-ink">
@@ -280,7 +280,7 @@ export function ExpertiseMap() {
                     <span className="block text-step--1 font-medium text-ink">
                       <T v={domain.label} />
                     </span>
-                    <span className="mono block text-step--2 uppercase tracking-[0.12em] text-ink-faint">
+                    <span className="block text-step--1 text-ink-faint">
                       <T v={domain.aside} />
                     </span>
                   </span>

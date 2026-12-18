@@ -1,20 +1,11 @@
 import type { Metadata, Viewport } from "next";
-import { Be_Vietnam_Pro, Cormorant_Garamond, JetBrains_Mono } from "next/font/google";
+import { Be_Vietnam_Pro, JetBrains_Mono } from "next/font/google";
 import { FloorPlan } from "@/components/navigation/floor-plan";
 import { World } from "@/components/world";
 import { profile } from "@/content/profile";
 import { tour } from "@/content/rooms";
 import { T } from "@/lib/i18n";
 import "./globals.css";
-
-/* Display — Cormorant Garamond. Old, high-contrast, quiet: the voice of the
-   wall text in a gallery, and it has a real Vietnamese cut. */
-const title = Cormorant_Garamond({
-  variable: "--font-title",
-  subsets: ["latin", "latin-ext", "vietnamese"],
-  display: "swap",
-  weight: ["400", "500", "600"],
-});
 
 /* Body — Be Vietnam Pro, drawn for Vietnamese. Tone marks are designed rather
    than stacked, which matters on a page that sets "Trương Vĩnh Thành" large
@@ -23,7 +14,7 @@ const body = Be_Vietnam_Pro({
   variable: "--font-body",
   subsets: ["latin", "latin-ext", "vietnamese"],
   display: "swap",
-  weight: ["300", "400", "500", "600"],
+  weight: ["300", "400", "500", "600", "700"],
 });
 
 /* Technical metadata — coordinates, dates, counts, labels. */
@@ -123,7 +114,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       lang="en"
       data-lang="en"
       data-scroll-behavior="smooth"
-      className={`${title.variable} ${body.variable} ${code.variable} h-full`}
+      className={`${body.variable} ${code.variable} h-full`}
       suppressHydrationWarning
     >
       <head>

@@ -41,7 +41,7 @@ function Arrow() {
 function LabelRow({ term, children }: { term: L; children: ReactNode }) {
   return (
     <div className="grid grid-cols-[7rem_minmax(0,1fr)] gap-x-4 border-t border-line-soft py-3 first:border-t-0 first:pt-0">
-      <dt className="mono pt-0.5 text-step--2 uppercase tracking-[0.13em] text-ink-faint">
+      <dt className="pt-0.5 text-step--1 text-ink-faint">
         <T v={term} />
       </dt>
       <dd className="text-step--1 text-ink">{children}</dd>
@@ -131,7 +131,7 @@ export default async function ExhibitPage({ params }: PageProps<"/projects/[id]"
           <div className="placard space-y-9 p-6 sm:p-10 lg:col-span-8">
             {sections.map((section) => (
               <section key={section.term.en}>
-                <h2 className="mono text-step--2 uppercase tracking-[0.14em] text-ink-faint">
+                <h2 className="text-step--1 text-ink-faint">
                   <T v={section.term} />
                 </h2>
                 <p className={`mt-3 max-w-[68ch] leading-[1.75] ${section.lead ? "text-step-1 text-ink" : "text-ink-soft"}`}>
@@ -142,7 +142,7 @@ export default async function ExhibitPage({ params }: PageProps<"/projects/[id]"
 
             {detail.breakdown ? (
               <section>
-                <h2 className="mono text-step--2 uppercase tracking-[0.14em] text-ink-faint">
+                <h2 className="text-step--1 text-ink-faint">
                   <T v={labels.split} />
                 </h2>
                 <div className="-mx-2 mt-3 overflow-x-auto px-2">
@@ -172,7 +172,7 @@ export default async function ExhibitPage({ params }: PageProps<"/projects/[id]"
           </div>
 
           <aside aria-labelledby="wall-label" className="placard p-6 sm:p-8 lg:col-span-4">
-            <h2 id="wall-label" className="mono text-step--2 uppercase tracking-[0.14em] text-accent">
+            <h2 id="wall-label" className="text-step--1 text-accent">
               <T v={labels.wallLabel} />
             </h2>
             <dl className="mt-5">
@@ -197,7 +197,7 @@ export default async function ExhibitPage({ params }: PageProps<"/projects/[id]"
               ) : null}
             </dl>
 
-            <h3 className="mono mt-7 text-step--2 uppercase tracking-[0.14em] text-ink-faint">
+            <h3 className="mt-7 text-step--1 text-ink-faint">
               <T v={labels.built} />
             </h3>
             <ul className="mt-3 flex flex-wrap gap-1.5">
@@ -210,7 +210,7 @@ export default async function ExhibitPage({ params }: PageProps<"/projects/[id]"
 
             {links.length > 0 ? (
               <>
-                <h3 className="mono mt-7 text-step--2 uppercase tracking-[0.14em] text-ink-faint">
+                <h3 className="mt-7 text-step--1 text-ink-faint">
                   <T v={labels.links} />
                 </h3>
                 <ul className="mt-3 space-y-1">

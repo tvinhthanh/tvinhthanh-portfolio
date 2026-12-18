@@ -26,7 +26,7 @@ function Docent() {
       <Reveal delay={200} className="w-full">
         <div className="placard p-5 sm:p-6">
           <div className="flex items-center justify-between gap-3">
-            <h2 className="mono text-step--2 uppercase tracking-[0.14em] text-accent">
+            <h2 className="text-step--1 text-accent">
               <T v={copy.glance} />
             </h2>
             <RobotToggle />
@@ -34,7 +34,7 @@ function Docent() {
           <dl className="mt-3 divide-y divide-line-soft">
             {profile.facts.map((fact) => (
               <div key={fact.label.en} className="grid grid-cols-[8.5rem_minmax(0,1fr)] gap-x-4 py-2.5">
-                <dt className="mono pt-0.5 text-step--2 uppercase tracking-[0.13em] text-ink-faint">
+                <dt className="pt-0.5 text-step--1 text-ink-faint">
                   <T v={fact.label} />
                 </dt>
                 <dd className="text-step--1 text-ink">
@@ -61,13 +61,10 @@ export function Threshold() {
         {/* The shield keeps the statement readable where the river crosses it. */}
         <div className="text-shield lg:col-span-7">
           <Reveal>
-            <p className="inline-flex items-center gap-2 rounded-full border border-line bg-surface px-3 py-1 text-step--2">
-              <span aria-hidden="true" className="pulse h-1.5 w-1.5 rounded-full bg-status-live" />
-              <span className="mono font-medium uppercase tracking-[0.14em] text-ink-soft">
-                <T v={profile.discipline} />
-              </span>
+            <p className="text-step-0 font-medium text-ink-soft">
+              <T v={profile.discipline} />
             </p>
-            <h1 id="lobby-title" className="display mt-6 max-w-[18ch] text-balance text-step-hero text-ink">
+            <h1 id="lobby-title" className="display mt-3 max-w-[18ch] text-balance text-step-hero text-ink">
               {profile.name}
             </h1>
           </Reveal>
@@ -79,7 +76,7 @@ export function Threshold() {
           </Reveal>
 
           <Reveal delay={240}>
-            <div className="mt-9 flex flex-wrap items-center gap-3">
+            <div className="mt-9 flex flex-wrap items-center gap-x-7 gap-y-4">
               <Link
                 href="/projects"
                 transitionTypes={["nav-forward"]}
@@ -92,17 +89,13 @@ export function Threshold() {
               </Link>
               <a
                 href={`mailto:${profile.email}`}
-                className="inline-flex h-12 items-center gap-2 rounded-base border border-line bg-surface px-5 text-step--1 text-ink no-underline transition-colors duration-200 hover:border-accent hover:text-accent"
+                className="inline-flex min-h-11 items-center text-step--1 text-ink underline decoration-line underline-offset-[5px] transition-colors duration-200 hover:text-accent hover:decoration-accent"
               >
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-                  <rect width="20" height="16" x="2" y="4" rx="2" />
-                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
-                </svg>
                 {profile.email}
               </a>
             </div>
             <p className="mt-5 flex flex-wrap items-center gap-x-5 gap-y-2 text-step--1">
-              <span className="mono text-step--2 uppercase tracking-[0.14em] text-ink-faint">
+              <span className="text-step--1 text-ink-faint">
                 <T v={copy.cv} />
               </span>
               {resumes.map((cv) => (
@@ -119,7 +112,7 @@ export function Threshold() {
           </Reveal>
 
           <Reveal delay={340}>
-            <dl className="mono mt-10 flex flex-wrap items-center gap-x-8 gap-y-3 text-step--2 uppercase tracking-[0.13em]">
+            <dl className="mono mt-10 flex flex-wrap items-center gap-x-8 gap-y-3 text-step--2">
               <div>
                 <dt className="sr-only">
                   <T v={t("Location", "Địa điểm")} />

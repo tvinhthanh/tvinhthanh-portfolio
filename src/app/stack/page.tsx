@@ -29,7 +29,6 @@ export default function StackRoom() {
 
       <Gallery
         id="tools"
-        aside={t("On the wall", "Trên tường")}
         title={t("Tools & capabilities", "Công cụ & năng lực")}
         intro={t(
           "Segment thickness and node density show where the ground is broadest — hover or tap a segment to read what is actually in it.",
@@ -48,7 +47,6 @@ export default function StackRoom() {
 
       <Gallery
         id="lab"
-        aside={t("On the bench", "Trên bàn")}
         title={t("3D lab", "Phòng thí nghiệm 3D")}
         intro={t(
           "A small collection of interactive models exploring structure, motion, and data visualization.",

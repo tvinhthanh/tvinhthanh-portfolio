@@ -31,7 +31,7 @@ export function Timeline() {
             />
 
             <div className="flex flex-wrap items-center gap-x-3 gap-y-2">
-              <p className="mono text-step--2 uppercase tracking-[0.14em] text-ink-faint">
+              <p className="mono text-step--2 text-ink-faint">
                 <span className="tnum">{label(role.start)}</span>
                 {/* Separators inherit --ink-faint: --hairline is a border colour
                     and drops to ~1.5:1 as type. */}
@@ -46,13 +46,13 @@ export function Timeline() {
               </p>
 
               {role.employmentType ? (
-                <span className="mono inline-flex items-center rounded-base border border-line-soft bg-surface-2/60 px-2 py-0.5 text-step--2 uppercase tracking-[0.12em] text-ink-soft">
+                <span className="inline-flex items-center rounded-base border border-line-soft bg-surface-2/60 px-2 py-0.5 text-step--1 text-ink-soft">
                   <T v={role.employmentType} />
                 </span>
               ) : null}
 
               {running ? (
-                <span className="mono inline-flex items-center gap-2 rounded-base border border-accent/40 bg-accent-wash px-2 py-0.5 text-step--2 uppercase tracking-[0.12em] text-accent">
+                <span className="inline-flex items-center gap-2 rounded-base border border-accent/40 bg-accent-wash px-2 py-0.5 text-step--1 text-accent">
                   <span aria-hidden="true" className="pulse h-1.5 w-1.5 rounded-full bg-status-live" />
                   <T v={current} />
                 </span>
@@ -61,7 +61,7 @@ export function Timeline() {
               {/* Held at the same time as another role — stated, so it cannot be
                   mistaken for a typo in the dates. */}
               {alongside.length > 0 ? (
-                <span className="mono inline-flex items-center rounded-base border border-line px-2 py-0.5 text-step--2 uppercase tracking-[0.12em] text-metal">
+                <span className="inline-flex items-center rounded-base border border-line px-2 py-0.5 text-step--1 text-metal">
                   <T
                     v={t(
                       `Alongside ${alongside.map((r) => r.company).join(", ")}`,
@@ -80,7 +80,7 @@ export function Timeline() {
               <span className="text-accent">{role.company}</span>
             </h3>
 
-            <p className="mono mt-1 text-step--2 uppercase tracking-[0.13em] text-ink-faint">
+            <p className="mt-1 text-step--1 text-ink-faint">
               <T v={role.location} />
             </p>
 

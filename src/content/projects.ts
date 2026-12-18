@@ -78,6 +78,7 @@ export const projects: Project[] = [
   {
     id: "rental-lv",
     repo: "rental-lv",
+    demoUrl: "https://rental-lv.vercel.app",
     name: t("Vehicle rental platform", "Nền tảng cho thuê xe"),
     summary: t(
       "Multi-tenant vehicle rental, end to end: booking → contract → deposit → handover → return → invoice → surcharge, with fleet documents, layered pricing and loyalty on top.",
@@ -87,7 +88,7 @@ export const projects: Project[] = [
     category: "business",
     language: "TypeScript",
     stars: 2,
-    updated: "2026-08-24",
+    updated: "2026-12-18",
     featured: true,
   },
   {
@@ -149,7 +150,7 @@ export const projects: Project[] = [
     category: "commerce",
     language: "TypeScript",
     stars: 0,
-    updated: "2026-02-15",
+    updated: "2026-08-24",
     featured: true,
   },
   {
@@ -183,6 +184,62 @@ export const projects: Project[] = [
     featured: true,
   },
   {
+    id: "test-system",
+    repo: "test-system",
+    name: t("Automation testing platform", "Nền tảng kiểm thử tự động"),
+    summary: t(
+      "Long-term memory for a Playwright suite: ingests every run, tracks each test across its last 500, flags flaky ones and groups a new failure with the ones it resembles. Test management, release gates, RBAC, and AI failure investigation that still works without an API key.",
+      "Bộ nhớ dài hạn cho bộ test Playwright: thu mọi lần chạy, theo dõi từng test qua 500 lần gần nhất, đánh dấu test flaky và gom failure mới với những lần giống nó. Có quản lý test case, release gate, RBAC, và AI điều tra failure vẫn chạy được khi không có API key.",
+    ),
+    built: ["Go", "PostgreSQL", "Playwright", "Vue 3", "Docker", "Caddy", "Ollama"],
+    category: "ai",
+    language: "Go",
+    stars: 0,
+    updated: "2026-12-16",
+    note: t(
+      "Test identity measured at precision 1.0000 / recall 0.9920; govulncheck and Go tests run in CI.",
+      "Nhận diện test đo được precision 1,0000 / recall 0,9920; govulncheck và test Go chạy trong CI.",
+    ),
+  },
+  {
+    id: "pos-supabase",
+    repo: "pos-supabase",
+    demoUrl: "https://tinh-tien-web.vercel.app",
+    name: t("Point of sale on Supabase", "Bán hàng tại quầy trên Supabase"),
+    summary: t(
+      "The cms-pos product rebuilt with no backend process to run. FastAPI, Celery and the Redis broker became 11 transactional RPCs, row-level security, Realtime and Edge Functions, and the anti-fraud rules moved into triggers any writer has to pass.",
+      "Sản phẩm cms-pos dựng lại mà không còn tiến trình backend nào phải vận hành. FastAPI, Celery và Redis được thay bằng 11 RPC có transaction, row-level security, Realtime và Edge Functions; các quy tắc chống gian lận chuyển xuống trigger mà mọi luồng ghi đều phải đi qua.",
+    ),
+    built: ["Supabase", "PostgreSQL", "RLS", "Edge Functions", "pg_cron", "Next.js", "TypeScript"],
+    category: "business",
+    language: "TypeScript",
+    stars: 0,
+    updated: "2026-12-16",
+    note: t(
+      "The migration notes list 26 defects found in the original, with a keep-or-fix decision for each.",
+      "Tài liệu migration ghi lại 26 lỗi tìm thấy ở bản gốc, kèm quyết định giữ hay sửa cho từng lỗi.",
+    ),
+  },
+  {
+    id: "Tvinhthanh-Interview-Animated-Web",
+    repo: "Tvinhthanh-Interview-Animated-Web",
+    demoUrl: "https://tvinhthanh-interview.vercel.app",
+    name: t("Scroll-driven 3D landing page", "Landing page 3D theo cuộn trang"),
+    summary: t(
+      "A Figma landing page rebuilt in Next.js, with a 3D robot that follows the reader down the page: DOM anchors are mapped to Three.js coordinates every frame and GSAP ScrollTrigger swaps its animation clips between sections.",
+      "Landing page từ Figma dựng lại bằng Next.js, kèm một robot 3D đi theo người đọc xuống trang: mỗi khung hình, các anchor trong DOM được quy đổi sang toạ độ Three.js và GSAP ScrollTrigger đổi clip animation giữa các section.",
+    ),
+    built: ["Next.js", "Three.js", "GSAP ScrollTrigger", "glTF-Transform", "meshopt"],
+    category: "frontend",
+    language: "JavaScript",
+    stars: 0,
+    updated: "2026-09-23",
+    note: t(
+      "Model cut from 5.4 MB to 574 KB; PageSpeed 98 mobile / 100 desktop, with a static image when there is no GPU.",
+      "Model giảm từ 5,4 MB xuống 574 KB; PageSpeed 98 mobile / 100 desktop, có ảnh tĩnh thay thế khi máy không có GPU.",
+    ),
+  },
+  {
     id: "lv-fe",
     repo: "lv-fe",
     name: t("Phone store — storefront", "Cửa hàng điện thoại — giao diện"),
@@ -208,11 +265,12 @@ export const projects: Project[] = [
     category: "business",
     language: "TypeScript",
     stars: 2,
-    updated: "2026-08-24",
+    updated: "2026-12-05",
   },
   {
     id: "phone-case",
     repo: "phone-case",
+    demoUrl: "https://phone-case-three.vercel.app",
     name: t("Accessory marketplace", "Chợ phụ kiện"),
     summary: t(
       "Multi-vendor accessory marketplace — each seller owns a store, with products, orders and reviews resolving through it.",
@@ -250,7 +308,7 @@ export const projects: Project[] = [
     category: "commerce",
     language: "TypeScript",
     stars: 0,
-    updated: "2026-08-24",
+    updated: "2026-09-25",
   },
   {
     id: "shop",
@@ -319,7 +377,7 @@ export const projects: Project[] = [
     built: ["Flutter", "Flame", "BLoC"],
     category: "game",
     language: "Dart",
-    stars: 0,
+    stars: 2,
     updated: "2026-08-24",
   },
   {
@@ -334,7 +392,7 @@ export const projects: Project[] = [
     category: "mobile",
     language: "Dart",
     stars: 3,
-    updated: "2026-08-24",
+    updated: "2026-10-15",
   },
   {
     id: "flame_menu_4games",
@@ -347,7 +405,7 @@ export const projects: Project[] = [
     built: ["Flutter", "Flame", "Spine"],
     category: "game",
     language: "Dart",
-    stars: 0,
+    stars: 2,
     updated: "2026-08-24",
   },
   {
@@ -367,6 +425,7 @@ export const projects: Project[] = [
   {
     id: "MMO_Nexus_WEB",
     repo: "MMO_Nexus_WEB",
+    demoUrl: "https://mmo-nexus-web.vercel.app",
     name: t("Marketing site + dashboard", "Trang marketing + dashboard"),
     summary: t(
       "Marketing site with an authenticated dashboard behind it.",
@@ -381,6 +440,7 @@ export const projects: Project[] = [
   {
     id: "2FAS-MMO",
     repo: "2FAS-MMO",
+    demoUrl: "https://2-fas-mmo.vercel.app",
     name: t("2FA landing page", "Landing page 2FA"),
     summary: t(
       "Landing page composed from isolated sections, so blocks can be reordered without touching each other.",
@@ -395,6 +455,7 @@ export const projects: Project[] = [
   {
     id: "Lash-Studio-Site",
     repo: "Lash-Studio-Site",
+    demoUrl: "https://replit.com/@tvinhthanhsg/Lash-Studio-Site",
     name: t("Lash studio booking", "Trang đặt lịch lash studio"),
     summary: t(
       "Booking site taken from a written brief to a working product.",

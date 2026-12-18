@@ -26,7 +26,7 @@ export default function ExperienceRoom() {
         ]}
       />
 
-      <Gallery id="roles" aside={t("Along the wall", "Dọc bức tường")} title={t("Roles", "Các vị trí")}>
+      <Gallery id="roles" title={t("Roles", "Các vị trí")}>
         <Reveal className="placard p-5 sm:p-8">
           <SpanChart />
         </Reveal>
@@ -35,10 +35,10 @@ export default function ExperienceRoom() {
         </div>
       </Gallery>
 
-      <Gallery id="background" aside={t("Education & languages", "Học vấn & ngôn ngữ")} title={t("Background", "Nền tảng")}>
+      <Gallery id="background" title={t("Background", "Nền tảng")}>
         <Reveal className="placard grid gap-x-10 gap-y-8 p-6 sm:p-10 md:grid-cols-2">
           <div>
-            <h3 className="mono text-step--2 uppercase tracking-[0.14em] text-ink-faint">
+            <h3 className="text-step--1 text-ink-faint">
               <T v={t("Education", "Học vấn")} />
             </h3>
             <p className="display mt-3 text-step-3 font-semibold text-ink">{education.school}</p>
@@ -47,7 +47,7 @@ export default function ExperienceRoom() {
             </p>
           </div>
           <div>
-            <h3 className="mono text-step--2 uppercase tracking-[0.14em] text-ink-faint">
+            <h3 className="text-step--1 text-ink-faint">
               <T v={t("Languages", "Ngôn ngữ")} />
             </h3>
             <ul className="mt-3 space-y-1.5">

@@ -58,7 +58,7 @@ export function SpanChart() {
             <span />
             <span className="relative block h-5">
               <span
-                className="mono absolute -translate-x-1/2 whitespace-nowrap text-step--2 uppercase tracking-[0.12em] text-accent"
+                className="mono absolute -translate-x-1/2 whitespace-nowrap text-step--2 text-accent"
                 style={{ left: `${(pct(window.from) + pct(window.to)) / 2}%` }}
               >
                 <T v={t("Concurrent", "Song song")} />
@@ -106,7 +106,7 @@ export function SpanChart() {
                 {year}
               </span>
             ))}
-            <span className="mono absolute right-0 top-1.5 text-step--2 uppercase tracking-[0.12em] text-accent">
+            <span className="mono absolute right-0 top-1.5 text-step--2 text-accent">
               <T v={t("now", "nay")} />
             </span>
           </span>

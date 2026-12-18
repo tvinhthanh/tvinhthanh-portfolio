@@ -3,7 +3,6 @@ import { T, t } from "@/lib/i18n";
 import { Reveal } from "../ui/reveal";
 
 const channels = [
-  { label: t("Email", "Email"), value: profile.email, href: `mailto:${profile.email}` },
   { label: t("Phone", "Điện thoại"), value: profile.phone, href: `tel:${profile.phoneHref}` },
   { label: t("GitHub", "GitHub"), value: `github.com/${profile.github}`, href: profile.githubUrl, external: true },
   { label: t("LinkedIn", "LinkedIn"), value: "Vĩnh Thành Trương", href: profile.linkedinUrl, external: true },
@@ -15,10 +14,7 @@ export function About() {
     <section id="intro" aria-labelledby="intro-title" className="pt-[var(--s-section)]">
       <div className="grid lg:grid-cols-12">
         <Reveal className="placard p-6 sm:p-10 lg:col-span-8">
-          <p className="meta text-ink-faint">
-            <T v={t("Curator's note", "Lời giới thiệu")} />
-          </p>
-          <h2 id="intro-title" className="display mt-3 text-step-4 font-semibold text-ink">
+          <h2 id="intro-title" className="display text-step-4 font-semibold text-ink">
             <T v={t("About", "Giới thiệu")} />
           </h2>
           <p className="mt-6 text-step-1 leading-[1.75] text-ink">
@@ -39,10 +35,7 @@ export function Desk() {
     <section id="contact" aria-labelledby="contact-title" className="scroll-mt-8 pt-[var(--s-section)]">
       <div className="grid lg:grid-cols-12">
         <Reveal className="placard p-6 sm:p-10 lg:col-span-8 lg:col-start-5">
-          <p className="meta text-ink-faint">
-            <T v={t("The front desk", "Quầy liên hệ")} />
-          </p>
-          <h2 id="contact-title" className="display mt-3 text-step-4 font-semibold text-ink">
+          <h2 id="contact-title" className="display text-step-4 font-semibold text-ink">
             <T v={t("Contact", "Liên hệ")} />
           </h2>
           <p className="mt-4 max-w-[54ch] text-ink-soft">
@@ -67,7 +60,7 @@ export function Desk() {
                 key={channel.label.en}
                 className="flex flex-wrap items-baseline justify-between gap-x-8 gap-y-1 border-t border-line py-3.5"
               >
-                <dt className="mono text-step--2 uppercase tracking-[0.14em] text-ink-faint">
+                <dt className="text-step--1 text-ink-faint">
                   <T v={channel.label} />
                 </dt>
                 <dd className="text-step--1">
@@ -82,7 +75,7 @@ export function Desk() {
               </div>
             ))}
             <div className="flex flex-wrap items-baseline justify-between gap-x-8 gap-y-1 border-t border-line py-3.5">
-              <dt className="mono text-step--2 uppercase tracking-[0.14em] text-ink-faint">
+              <dt className="text-step--1 text-ink-faint">
                 <T v={t("Location", "Địa điểm")} />
               </dt>
               <dd className="text-step--1 text-ink">
@@ -90,7 +83,7 @@ export function Desk() {
               </dd>
             </div>
             <div className="flex flex-wrap items-baseline justify-between gap-x-8 gap-y-2 border-y border-line py-3.5">
-              <dt className="mono text-step--2 uppercase tracking-[0.14em] text-ink-faint">
+              <dt className="text-step--1 text-ink-faint">
                 <T v={t("Résumé", "CV")} />
               </dt>
               <dd className="flex flex-wrap gap-x-5 gap-y-2">
@@ -108,7 +101,7 @@ export function Desk() {
             </div>
           </dl>
 
-          <p className="mono mt-8 text-step--2 uppercase tracking-[0.14em] text-ink-faint">
+          <p className="mono mt-8 text-step--2 text-ink-faint">
             {profile.nameLatin}
             <span aria-hidden="true" className="mx-2">
               /

@@ -17,9 +17,7 @@ const holds: Record<Exclude<RoomId, "lobby">, L> = {
 };
 
 const copy = {
-  eyebrow: t("Floor directory", "Sơ đồ các phòng"),
   title: t(`${tourRooms.length} rooms along the river`, `${tourRooms.length} phòng dọc dòng sông`),
-  enter: t("Enter", "Vào phòng"),
 };
 
 /** The doorways out of the lobby. Each arch carries the room's name, which
@@ -30,10 +28,7 @@ export function Directory() {
   return (
     <section id="directory" aria-labelledby="directory-title" className="pt-[var(--s-section)]">
       <div className="text-shield max-w-[48rem]">
-        <p className="meta text-ink-faint">
-          <T v={copy.eyebrow} />
-        </p>
-        <h2 id="directory-title" className="display mt-3 text-step-5 text-ink">
+        <h2 id="directory-title" className="display text-step-5 text-ink">
           <T v={copy.title} />
         </h2>
         <p className="mt-4 max-w-[52ch] text-ink-soft">
@@ -41,9 +36,9 @@ export function Directory() {
         </p>
       </div>
 
-      <ol className="mt-10 grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-4">
+      <ol className="mt-10 grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-5">
         {tourRooms.map((room, i) => (
-          <li key={room.id}>
+          <li key={room.id} className={i === 0 ? "arch-lead" : undefined}>
             <Reveal delay={i * 70} className="h-full">
               <Link href={room.href} transitionTypes={["nav-forward"]} className="arch group">
                 <span aria-hidden="true" className="display text-step-5 leading-none text-accent">
@@ -54,12 +49,8 @@ export function Directory() {
                     <T v={room.label} />
                   </span>
                 </RoomTitle>
-                <span className="mono mt-3 block text-step--2 uppercase tracking-[0.12em] text-ink-faint">
+                <span className="mt-3 block text-step--1 text-ink-faint">
                   <T v={holds[room.id]} />
-                </span>
-                <span aria-hidden="true" className="mono mt-auto inline-flex items-center gap-2 pt-6 text-step--2 uppercase tracking-[0.14em] text-accent">
-                  <T v={copy.enter} />
-                  <span className="transition-transform duration-300 group-hover:translate-x-1">→</span>
                 </span>
               </Link>
             </Reveal>

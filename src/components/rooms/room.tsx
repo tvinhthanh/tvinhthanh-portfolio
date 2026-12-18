@@ -43,8 +43,7 @@ export function RoomHeader({ id, facts = [] }: { id: RoomId; facts?: L[] }) {
   const room = getRoom(id);
   return (
     <header className="text-shield max-w-[62rem]">
-      <p className="meta flex items-center gap-3 text-ink-soft">
-        <span aria-hidden="true" className="h-[7px] w-[7px] rounded-full bg-accent shadow-[0_0_0_3px_var(--accent-wash)]" />
+      <p className="meta text-ink-soft">
         <T v={room.aside} />
       </p>
       <RoomTitle id={id}>
@@ -56,7 +55,7 @@ export function RoomHeader({ id, facts = [] }: { id: RoomId; facts?: L[] }) {
         <T v={room.wall} />
       </p>
       {facts.length > 0 ? (
-        <ul className="mono mt-7 flex flex-wrap gap-x-6 gap-y-2 text-step--2 uppercase tracking-[0.13em] text-ink-faint">
+        <ul className="mt-7 flex flex-wrap gap-x-6 gap-y-2 text-step--1 text-ink-faint">
           {facts.map((fact) => (
             <li key={fact.en} className="flex items-center gap-2">
               <span aria-hidden="true" className="h-px w-3 bg-hairline" />
@@ -73,25 +72,18 @@ export function RoomHeader({ id, facts = [] }: { id: RoomId; facts?: L[] }) {
 export function Gallery({
   id,
   title,
-  aside,
   intro,
   children,
 }: {
   id: string;
   title: L;
-  aside?: L;
   intro?: L;
   children: ReactNode;
 }) {
   return (
     <section id={id} aria-labelledby={`${id}-title`} className="scroll-mt-8 pt-[var(--s-section)]">
       <div className="text-shield max-w-[52rem]">
-        {aside ? (
-          <p className="meta text-ink-faint">
-            <T v={aside} />
-          </p>
-        ) : null}
-        <h2 id={`${id}-title`} className="display mt-3 text-step-4 text-ink">
+        <h2 id={`${id}-title`} className="display text-step-4 text-ink">
           <T v={title} />
         </h2>
         {intro ? (
